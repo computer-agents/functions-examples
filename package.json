@@ -1,0 +1,8 @@
+{
+  "name": "@computer-agents/functions-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check hello-world/index.mjs && node --check database-contact-form/index.mjs && node --check secure-webhook/index.mjs && node --check agent-run-api/index.mjs"
+  }
+}
