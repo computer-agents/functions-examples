@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "dependencies": {
+    "computer-agents": "^2.6.2"
+  }
+}

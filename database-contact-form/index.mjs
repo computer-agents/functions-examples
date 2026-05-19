@@ -2,7 +2,7 @@ import {
   createDatabaseCollection,
   createDatabaseDocument,
   listDatabaseCollections,
-} from './computer-agents.runtime.server.mjs';
+} from 'computer-agents/runtime/server';
 
 const COLLECTION_NAME = 'contact_submissions';
 

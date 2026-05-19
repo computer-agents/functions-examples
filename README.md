@@ -16,7 +16,13 @@ Computer Agents wraps the handler in a managed HTTP runtime. The handler receive
 - `context.computerAgents`: connected project resource metadata
 - `context.env`: runtime environment variables
 
-When a Function is deployed, Computer Agents writes `computer-agents.runtime.server.mjs` into the source root. Import from that generated module when a function needs connected databases, secrets, auth modules, or agent runtimes.
+When a Function needs connected databases, secrets, auth modules, or agent runtimes, import the runtime helpers from the official SDK:
+
+```js
+import { getSecretValue } from 'computer-agents/runtime/server';
+```
+
+Each example that uses runtime helpers includes `computer-agents` in its `package.json`, so Computer Agents installs the SDK during deployment.
 
 ## Examples
 

@@ -1,4 +1,4 @@
-import { startAgentRun } from './computer-agents.runtime.server.mjs';
+import { startAgentRun } from 'computer-agents/runtime/server';
 
 function json(status, body) {
   return Response.json(body, { status });
