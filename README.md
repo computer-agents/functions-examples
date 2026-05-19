@@ -13,8 +13,10 @@ export default async function handler(request, context) {
 Computer Agents wraps the handler in a managed HTTP runtime. The handler receives:
 
 - `request`: a standard Web `Request`
-- `context.testbase`: connected project resource metadata
+- `context.computerAgents`: connected project resource metadata
 - `context.env`: runtime environment variables
+
+When a Function is deployed, Computer Agents writes `computer-agents.runtime.server.mjs` into the source root. Import from that generated module when a function needs connected databases, secrets, auth modules, or agent runtimes.
 
 ## Examples
 
